@@ -1,0 +1,7 @@
+{
+  "name": "Remix: MindSpark",
+  "description": "Premium AI Study Suite for students. Features advanced summarization, image analysis, and a powerful API Explorer for developers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
